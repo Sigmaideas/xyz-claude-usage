@@ -1,0 +1,5 @@
+{
+  "name": "xyz-mods",
+  "owner": { "name": "XYZ" },
+  "plugins": [{ "name": "xyz-usage", "source": "./", "description": "XYZ 포탈에 내 Claude 한도 사용률(%)을 보낸다" }]
+}
